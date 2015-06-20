@@ -6,3 +6,5 @@ What should be in six half-hour lessons?
 4.  Fourth formative assessment
 5.  Fifth formative assessment
 6.  Sixth formative assessment
+
+Summative assessment:
