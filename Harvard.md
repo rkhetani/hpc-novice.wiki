@@ -1,4 +1,4 @@
-**I just filled in some structure based on our etherpad notes, but please don't hesitate to change around as you see fit.**
+**I just filled in some structure based on our etherpad notes, but please don't hesitate to fill in the topics and change around as you see fit.**
 
 What should be in six half-hour lessons?
 
