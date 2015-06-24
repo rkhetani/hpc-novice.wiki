@@ -1,11 +1,11 @@
 What should be in six half-hour lessons?
 
 1. Introduction to HPC and accessing the cluster (30-45 min)
-* Discussion of computer components (CPU, storage, memory)
-* Explanation of terminology (nodes, cores, threads, cluster, serial/parallel processes)
-* Structure of the cluster (login nodes, job scheduler, etc.)
-* Accessing the cluster with ssh and discussion of cluster filesystem set-up
-* **Activity:** practice navigating the filesystem using Unix commands – navigate between /home and /groups - find and edit a file.
+   - Discussion of computer components (CPU, storage, memory)
+   - Explanation of terminology (nodes, cores, threads, cluster, serial/parallel processes)
+   - Structure of the cluster (login nodes, job scheduler, etc.)
+   - Accessing the cluster with ssh and discussion of cluster filesystem set-up
+   - **Activity:** practice navigating the filesystem using Unix commands – navigate between /home and /groups - find and edit a file.
 
 2. Transferring files to/from the cluster (20-30 min)
 3. Queues and partitions/allocations (30 min)
