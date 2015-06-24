@@ -15,7 +15,6 @@ What should be in six half-hour lessons?
    - **Activity:** Start an interactive session, include specific options (number of cores, notification when job finishes, sending output to file, runlimit, etc.)
 
 4. Accessing tools in the cluster by exporting PATH and using modules (30-45 min)
-module (or other tool)
 5. Submission scripts and batch job submission (30 min)
 6. MPI and multithreading (30 min)
 
