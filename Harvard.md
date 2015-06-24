@@ -12,7 +12,7 @@ What should be in six half-hour lessons?
    - Discussion of batch job scheduler, queuing and scheduling
    - Queue structure and priority
    - Job scheduler commands
-   - **Activity:** Start an interactive session, include specific options (number of cores, notification when job finishes, sending output to file, runlimit, etc.)
+   - **Activity:** Start an interactive session, include specific options (number of cores, runlimit, etc.)
 
 4. Accessing tools in the cluster by exporting PATH and using modules (30-45 min)
 5. Submission scripts and batch job submission (30 min)
