@@ -1,3 +1,5 @@
+**I just filled in some structure based on our wiki, but please don't hesitate to change around as you see fit.**
+
 What should be in six half-hour lessons?
 
 1. Introduction to HPC and accessing the cluster (30-45 min)
